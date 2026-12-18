@@ -1,0 +1,10 @@
+{
+  "name": "ShieldGuard AI",
+  "short_name": "ShieldGuard",
+  "description": "Student and family scam protection assistant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0b1730",
+  "icons": [{"src":"/shield.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
